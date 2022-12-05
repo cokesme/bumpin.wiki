@@ -49,7 +49,6 @@ windows firewall control?
    - proximity and wifi direct
    - cast to device
 
-
 - x64 devtools 
   - set the shortcut start in profile to %userprofile%
 
@@ -60,3 +59,4 @@ windows firewall control?
 
 - installing python3.11 with windows installer
    - disable the path limit
+   - add local python docs to chrome search engine
