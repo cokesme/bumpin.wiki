@@ -61,5 +61,24 @@ windows firewall control?
    - disable the path limit
    - add local python docs to chrome search engine
 
+- vs code extensions:
+   - c/c++
+   - pylance
+   - eslint
+   - github pull request
+   - live share
+   - prettier
+   - python
+   - rust-analyzer
+
 - cargo install:
-   - ripgrep (which is annoying since vs code already installs this)
+   - ripgrep (which is annoying since vs code already installs this, from source no lock file)
+   - htmlq (from source with no lock file)
+   - dust (du-dust, from source no lock file)
+   - bat (going to try, from source with lock file)
+   - fd-find (no lockfile)
+   - sd (no lock)
+   - zoxide (with lock)
+
+- rustup install:
+   - rustfmt
