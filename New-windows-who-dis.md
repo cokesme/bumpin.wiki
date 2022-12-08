@@ -62,4 +62,4 @@ windows firewall control?
    - add local python docs to chrome search engine
 
 - cargo install:
-   - ripgrep 
+   - ripgrep (which is annoying since vs code already installs this)
