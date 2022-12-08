@@ -60,3 +60,6 @@ windows firewall control?
 - installing python3.11 with windows installer
    - disable the path limit
    - add local python docs to chrome search engine
+
+- cargo install:
+   - ripgrep 
