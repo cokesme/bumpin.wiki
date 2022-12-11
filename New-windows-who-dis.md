@@ -82,3 +82,7 @@ windows firewall control?
 
 - rustup install:
    - rustfmt
+
+- drivers
+   - probably some for the moonlander
+   - probably some for the the samsung buds
