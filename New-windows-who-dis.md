@@ -86,3 +86,17 @@ windows firewall control?
 - drivers
    - probably some for the moonlander
    - probably some for the the samsung buds
+
+- wdk 
+  really hoping I can ignore all of this bullshit: 
+  ```
+  Visual Studio 2022 is not supported by the Windows 11, version 21H2 WDK. To use Visual Studio 2022 to develop and test drivers, download the Windows 11, version 22H2 WDK. For details, see Download the Windows Driver Kit (WDK).
+  ```
+  https://learn.microsoft.com/en-us/windows-hardware/drivers/other-wdk-downloads
+  by just not using vs directly and just using the commandline
+  https://go.microsoft.com/fwlink/?linkid=2128854
+  for 22h2
+
+  well, I tried to do this without much else, then I installed the libs for 2017 and 2019 and the sdk for 2019
+  and now I'm just moving the 2019 wdk shit around to the 2022 shit ... v141 v143 and v17..v16...
+  didn't work. time to uninstall all that shit
