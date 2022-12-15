@@ -100,3 +100,6 @@ windows firewall control?
   well, I tried to do this without much else, then I installed the libs for 2017 and 2019 and the sdk for 2019
   and now I'm just moving the 2019 wdk shit around to the 2022 shit ... v141 v143 and v17..v16...
   didn't work. time to uninstall all that shit
+
+
+  - installing obs
