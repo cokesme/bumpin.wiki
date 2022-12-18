@@ -102,4 +102,16 @@ windows firewall control?
   didn't work. time to uninstall all that shit
 
 
-  - installing obs
+- installing obs
+
+- pc health check (says I have everything aside from a supported cpu, rip)
+
+- err check tool, though that shit doesn't have everything
+
+- ran sfc /scannow and all the shit to try to fix things but no luck
+
+- switched fastboot off
+
+- creating venvs in `%ud%\.envs`
+
+-vlc of course
