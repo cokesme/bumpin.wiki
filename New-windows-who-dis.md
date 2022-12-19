@@ -114,4 +114,4 @@ windows firewall control?
 
 - creating venvs in `%ud%\.envs`
 
--vlc of course
+- vlc of course
