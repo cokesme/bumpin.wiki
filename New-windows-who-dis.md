@@ -115,3 +115,7 @@ windows firewall control?
 - creating venvs in `%ud%\.envs`
 
 - vlc of course
+
+- putty to try to serial with usb to serial
+
+- balena etcher for make usb linux
