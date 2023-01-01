@@ -120,3 +120,6 @@ windows firewall control?
 - putty to try to serial with usb to serial
 
 - balena etcher for make usb linux
+    - nodejs app thing, uninstalled right after
+
+- turn off the .js file extension being associated with the js dev thing
