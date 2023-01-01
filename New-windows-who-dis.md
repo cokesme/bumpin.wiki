@@ -10,12 +10,13 @@
   - set ctrl+shift+v in settings to allow paste
 
 - windows git
-  - installed with winget
+  - installed with winget (https://github.com/microsoft/git, an evolution of https://github.com/microsoft/scalar/, https://devblogs.microsoft.com/devops/introducing-scalar/, https://winget.run/pkg/Microsoft/Git)
+  - forcabily installs a bunch of git shit that I dont want like vim and mingw
 
 - windows sdk setup 
    - cancelled 
 
-- using visual studio 2022 build tools insall instead 
+- using visual studio 2022 build tools intsall instead 
    - msvc latest and spectre mitigations
    - windows sdk for win 10
 
