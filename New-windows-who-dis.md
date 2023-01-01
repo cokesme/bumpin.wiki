@@ -128,3 +128,5 @@ windows firewall control?
 - turning off printer services doesn't seem to affect anything I care about.
 - no idea why rdc is turned on nor why the tcp port sharing is turned on
 - install latest powershell (core?) `winget install --id Microsoft.Powershell --source winget`
+
+- https://support.hp.com/us-en/help/hp-pc-hardware-diagnostics says there ain't nothing wrong...
