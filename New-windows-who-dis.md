@@ -130,3 +130,5 @@ windows firewall control?
 - install latest powershell (core?) `winget install --id Microsoft.Powershell --source winget`
 
 - https://support.hp.com/us-en/help/hp-pc-hardware-diagnostics says there ain't nothing wrong...
+
+- uninstalled all hp shit and intel graphics center..
