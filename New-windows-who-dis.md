@@ -1,7 +1,7 @@
 - some feature shit
 - edge
 - chrome
-- ublock
+- ublock or was it ublock origin...(did origin the second time)
 - lastpass extension
 - vs code, user install
 - aws cli
