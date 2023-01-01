@@ -16,7 +16,7 @@
 - windows sdk setup 
    - cancelled 
 
-- using visual studio 2022 build tools intsall instead 
+- using visual studio 2022 build tools intsall instead (6gb total)
    - msvc latest and spectre mitigations
    - windows sdk for win 10
 
