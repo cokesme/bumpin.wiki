@@ -123,3 +123,8 @@ windows firewall control?
     - nodejs app thing, uninstalled right after
 
 - turn off the .js file extension being associated with the js dev thing
+
+- turn off the cifs 1.0 and turn off powersehll 2.0 since you need the older .net framework to support it anyways and that isn't enabled\
+- turning off printer services doesn't seem to affect anything I care about.
+- no idea why rdc is turned on nor why the tcp port sharing is turned on
+- install latest powershell (core?) `winget install --id Microsoft.Powershell --source winget`
