@@ -134,3 +134,6 @@ windows firewall control?
 - uninstalled all hp shit and intel graphics center..
 ...
 - installed hp uefi thing that broke tpm?
+- went through an insane dance trying to update the bios for the laptop and finally did so? and seemingly the tpm as well?, but I'm not quite sure why the tpm is still reporting an issue when doing scep
+
+- downloaded pscale zip
