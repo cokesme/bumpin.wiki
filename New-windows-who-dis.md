@@ -137,3 +137,5 @@ windows firewall control?
 - went through an insane dance trying to update the bios for the laptop and finally did so? and seemingly the tpm as well?, but I'm not quite sure why the tpm is still reporting an issue when doing scep
 
 - downloaded pscale zip
+- mysql shell zip for pscale, 8.0.31, https://dev.mysql.com/downloads/mysql/
+- prisma shit for node
