@@ -139,3 +139,25 @@ windows firewall control?
 - downloaded pscale zip
 - mysql shell zip for pscale, 8.0.31, https://dev.mysql.com/downloads/mysql/
 - prisma shit for node
+
+- windbg preview
+
+- enabled the wsl, hypervisor platform and virtual machine platform options
+
+## desktop
+- 24 gb
+- 4 core
+- 200gb 
+- vs codium, but this doesn't work with msft remote dev plugin and environments
+- windbg preview
+- vs installer tons of dev tools, clang and asan
+- hyper-v
+- ubuntu vm 
+- windows git
+- xbox
+- bindiff
+- java zip for ghidra
+- ghidra
+- binexport for ghidra
+- wsl2, ubuntu 22
+- windows terminal
