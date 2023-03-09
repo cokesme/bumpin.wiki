@@ -139,10 +139,9 @@ windows firewall control?
 - downloaded pscale zip
 - mysql shell zip for pscale, 8.0.31, https://dev.mysql.com/downloads/mysql/
 - prisma shit for node
-
 - windbg preview
-
 - enabled the wsl, hypervisor platform and virtual machine platform options
+- wireguard
 
 ## desktop
 - 24 gb
@@ -161,3 +160,7 @@ windows firewall control?
 - binexport for ghidra
 - wsl2, ubuntu 22
 - windows terminal
+- docker
+- arduino studio and drivers
+- protoc? 
+- vs code proper?
