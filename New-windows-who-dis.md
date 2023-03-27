@@ -142,6 +142,8 @@ windows firewall control?
 - windbg preview
 - enabled the wsl, hypervisor platform and virtual machine platform options
 - wireguard
+- amazon correta jdk 17
+- ghidra
 
 ## desktop
 - 24 gb
