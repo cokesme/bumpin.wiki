@@ -46,3 +46,10 @@
    38 | #error "WireGuard has been merged into Linux >= 5.6 and therefore this compatibility module is no longer required."
       |  ^~~~~
     ```
+- docker: https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository
+- change the default linux modules on boot to include wireguard: by changing the file: `/etc/modules-load.d/modules.conf` to include `wireguard`
+- make ghidra user
+```
+ghidra@ubuntu-:~$ ls
+amazon-corretto-17-x64-linux-jdk.tar.gz  amazon-corretto-17.0.6.10.1-linux-x64  data  ghidra  ghidra_10.2.3_PUBLIC  ghidra_10.2.3_PUBLIC_20230208.zip  java
+```
